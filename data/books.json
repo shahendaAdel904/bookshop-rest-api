@@ -1,0 +1,36 @@
+[
+  {
+    "isbn": "9780143126560",
+    "title": "The Martian",
+    "authors": [
+      "Andy Weir"
+    ],
+    "description": "Sci-fi novel",
+    "reviews": [
+      {
+        "id": "r1",
+        "user": "alice",
+        "rating": 5,
+        "comment": "Loved it",
+        "date": "2025-10-01"
+      },
+      {
+        "user": {
+          "username": "shahenda",
+          "iat": 1761402060,
+          "exp": 1761405660
+        },
+        "comment": "This book really helped me understand Node.js!"
+      }
+    ]
+  },
+  {
+    "isbn": "9780261103573",
+    "title": "The Fellowship of the Ring",
+    "authors": [
+      "J.R.R. Tolkien"
+    ],
+    "description": "Fantasy",
+    "reviews": []
+  }
+]
